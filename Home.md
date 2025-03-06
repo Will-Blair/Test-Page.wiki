@@ -1,4 +1,7 @@
+# Table of Contents
 
+1. [Polestar](#pws-polestar)
+2. [Sprints](#-6-sprint-rota)
 
 # Heading 1
 
