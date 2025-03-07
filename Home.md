@@ -153,6 +153,6 @@ Tables in the wiki:
 
 <div align="left">
     <a href="https://www.youtube.com/watch?v=HZDt2m3G7Nc">
-        <img src="https://www.youtube.com/watch?v=HZDt2m3G7Nc/0.jpg" style="width:100%;">
+        <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
     </a>
 </div>
