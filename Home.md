@@ -116,22 +116,20 @@ Font size and color do not work
 <br>
 
 
-Image:
+Tutor Image:
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
-      </a>
-</div>
+My Image:
 
 ![340559](https://github.com/user-attachments/assets/7ea23f6c-7fa5-4680-b467-b1bf1486f3d6)
 
+Email link:
 
 [will.blair@aldautomotive.com](mailto:will.blair@aldautomotive.com)
 
 
+Embedded YouTube:
 
 <div align="left">
     <a href="https://www.youtube.com/watch?v=HZDt2m3G7Nc">
