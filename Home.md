@@ -122,7 +122,15 @@ Tutor Image:
 
 My Image:
 
-![340559](https://github.com/user-attachments/assets/7ea23f6c-7fa5-4680-b467-b1bf1486f3d6) style="width:50%;"
+![340559](https://github.com/user-attachments/assets/7ea23f6c-7fa5-4680-b467-b1bf1486f3d6)
+
+Resizing above image using HTML code (internal/external):
+
+
+<img src="https://github.com/user-attachments/assets/7ea23f6c-7fa5-4680-b467-b1bf1486f3d6" width="200">
+
+
+<br><br>
 
 Email link:
 
@@ -133,6 +141,6 @@ Embedded YouTube:
 
 <div align="left">
     <a href="https://www.youtube.com/watch?v=HZDt2m3G7Nc">
-        <img src="https://img.youtube.com/vi/HZDt2m3G7Nc/0.jpg" style="width:100%;">
+        <img src="https://img.youtube.com/vi/HZDt2m3G7Nc/0.jpg" style="width:75%;">
     </a>
 </div>
