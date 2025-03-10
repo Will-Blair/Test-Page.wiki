@@ -20,29 +20,10 @@ bullet lists:
 * list item
 * list item
 * list item
-***
-
 
 1. list item
 1. list item
 1. list item
-
-> list item
-> list item
-> list item
-
-
-***
-
-
----
-Tags:
-- style guide
-- grammar
-- punctuation
-- naming conventions
-Title: TA Style Guide
---- 
 
 Tables: Markdown
 
