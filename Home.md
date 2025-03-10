@@ -43,10 +43,7 @@ Tags:
 Title: TA Style Guide
 --- 
 
-| _The **TA Style Guide** Wiki provides a style guide for use in writing and naming ._ |
-|-|
-
-
+Tables: Markdown
 
 # **PWS Polestar**
 
@@ -60,6 +57,9 @@ Title: TA Style Guide
 | | | | PL | CH | WM | ESign | Cancellable |
 <br>
 
+Tables: HTML
+
+Font size and color do not work
 
 # <font size=5>📅&nbsp; 6. Sprint Rota
 ---
