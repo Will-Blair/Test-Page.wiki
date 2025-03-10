@@ -122,7 +122,7 @@ Tutor Image:
 
 My Image:
 
-![340559](https://github.com/user-attachments/assets/7ea23f6c-7fa5-4680-b467-b1bf1486f3d6)
+![340559](https://github.com/user-attachments/assets/7ea23f6c-7fa5-4680-b467-b1bf1486f3d6) style="width:50%;"
 
 Email link:
 
