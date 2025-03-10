@@ -31,6 +31,7 @@ bullet lists:
 > list item
 > list item
 
+
 ***
 
 
@@ -126,21 +127,8 @@ Font size and color do not work
 </table>
 <br>
 
-https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/This-is-My-First-Page-Here
+Indented lists:
 
-
-# Table of Contents
-1. [My Topic Title](#My-Topic-Title)
-2. [My topic subtitle](#my-topic-subtitle)
-
-
-# My Topic Title
-## My topic subtitle
-Here comes my text. The next one is a set of steps:
-1. Step 1.
-2. Step 2....
-
-[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 * 1. 1. 1. 
 1. 
 1. 
