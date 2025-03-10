@@ -11,6 +11,28 @@
 
 #### Heading 4
 
+normal **bold** _italic_
+
+`code`
+
+bullet lists:
+
+* list item
+* list item
+* list item
+***
+
+
+1. list item
+1. list item
+1. list item
+
+> list item
+> list item
+> list item
+
+***
+
 
 ---
 Tags:
